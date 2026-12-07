@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1226">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%2210%22%20fill%3D%22%230b1226%22/%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2224%22%20r%3D%2213%22%20fill%3D%22none%22%20stroke%3D%22%23f2b84b%22%20stroke-width%3D%223%22/%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%2224%22%20r%3D%2213%22%20fill%3D%22none%22%20stroke%3D%22%23cdd8ff%22%20stroke-width%3D%223%22/%3E%3Ctext%20x%3D%2224%22%20y%3D%2231.5%22%20text-anchor%3D%22middle%22%20font-family%3D%22Georgia%2Cserif%22%20font-weight%3D%22700%22%20font-size%3D%2221%22%20fill%3D%22%23fff%22%3EJ%3C/text%3E%3C/svg%3E">
+<title>Jumelle · Mode femme et homme</title>
+<meta name="description" content="Boutique Jumelle : robes, pantalons, culottes, chemises et plus. Commande directement sur WhatsApp.">
+<style>
+:root{color-scheme:dark;--bg:#0b1226;--card:#131d3a;--card2:#18244a;--ink:#eef2ff;--mut:#9fadd4;--line:#26365f;--gold:#f2b84b;--onrose:#1b1405;--soft:#cdd8ff;--wa:#25d366;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body.lock{overflow:hidden}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+a{color:inherit}
+button{font-family:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.top{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:12px;padding:10px max(16px,calc(50% - 590px));background:rgba(11,18,38,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:24px;font-weight:700;letter-spacing:.14em;color:var(--soft);text-decoration:none;margin-right:auto}
+.logo small{display:block;font:600 9px system-ui;letter-spacing:.3em;color:var(--gold);margin-top:-2px}
+.lg{flex:0 0 auto}
+.nav{display:none;gap:22px;font-size:14px;color:var(--mut)}
+.nav a{text-decoration:none}.nav a:hover{color:var(--ink)}
+@media (min-width:900px){.nav{display:flex}}
+.cbtn{position:relative;display:flex;align-items:center;gap:8px;background:var(--card2);border:1px solid var(--line);color:var(--ink);padding:9px 14px;border-radius:999px;font-weight:700;font-size:14px;cursor:pointer}
+.cbtn svg,.nwa svg,.fab svg{width:18px;height:18px}
+.cnt{min-width:20px;height:20px;border-radius:10px;background:var(--gold);color:var(--onrose);font-size:12px;display:inline-flex;align-items:center;justify-content:center;padding:0 5px}
+.nwa{display:flex;align-items:center;gap:6px;background:var(--wa);color:#06361a;font-weight:700;text-decoration:none;padding:9px 12px;border-radius:999px;font-size:14px}
+.hero{padding:30px max(18px,calc(50% - 590px)) 26px;background:radial-gradient(120% 120% at 100% 0%,#2a4aa3 0%,#15265a 45%,#070d20 100%)}
+.hero .in{display:grid;gap:22px}
+@media (min-width:900px){.hero .in{grid-template-columns:1.1fr 1fr;align-items:center;gap:48px}}
+.eyebrow{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
+.hero h1{font-family:var(--serif);font-size:clamp(34px,6vw,60px);line-height:1.08;margin:0}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p.sub{margin:12px 0 0;max-width:480px;color:var(--soft);opacity:.9}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tile{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:20px;padding:14px 12px 12px;text-align:left;color:var(--ink);cursor:pointer;min-height:170px;display:flex;flex-direction:column;justify-content:flex-end}
+.tile.f{background:linear-gradient(160deg,#6d2a63,#2c1a52)}
+.tile.h{background:linear-gradient(160deg,#1f4f99,#12234d)}
+.tile svg{position:absolute;right:6px;top:10px;height:110px;width:auto;opacity:.95;filter:drop-shadow(0 6px 8px rgba(0,0,0,.3))}
+.tile b{font-family:var(--serif);font-size:22px;letter-spacing:.08em;text-transform:uppercase}
+.tile span{font-size:12px;color:var(--soft)}
+.how{display:flex;gap:10px;max-width:1180px;margin:0 auto;padding:16px 16px 0;overflow-x:auto;scrollbar-width:none}
+.how::-webkit-scrollbar{display:none}
+.how div{flex:1 0 190px;display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;font-size:13px;color:var(--mut)}
+.how b{flex:0 0 28px;height:28px;border-radius:50%;background:var(--gold);color:var(--onrose);display:flex;align-items:center;justify-content:center;font-family:var(--serif)}
+.shop{max-width:1180px;margin:0 auto;padding:22px 16px 10px;display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+@media (min-width:900px){.shop{grid-template-columns:240px minmax(0,1fr);gap:30px}.side{position:sticky;top:78px;align-self:start}}
+.side h2,.main h2{font-family:var(--serif);font-size:24px;margin:0 0 8px}
+.side input{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font:16px system-ui}
+.grp{margin-top:12px}
+.grp .t{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);margin-bottom:6px}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:0 0 auto;padding:9px 16px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;font:600 14px system-ui;cursor:pointer;text-align:left}
+.chips button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--onrose)}
+@media (min-width:900px){.chips{flex-direction:column;overflow:visible}.chips button{border-radius:12px;width:100%}}
+.items{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+@media (min-width:700px){.items{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
+@media (min-width:1100px){.items{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.it{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:grid;grid-template-columns:120px minmax(0,1fr);min-width:0}
+@media (min-width:700px){.it{grid-template-columns:minmax(0,1fr)}}
+.pimg{position:relative;display:flex;align-items:center;justify-content:center;min-height:150px}
+@media (min-width:700px){.pimg{min-height:200px}}
+.art{display:flex;width:100%;height:100%;align-items:center;justify-content:center;padding:8px}
+.pimg svg{height:120px;width:auto;filter:drop-shadow(0 4px 5px rgba(0,0,0,.15))}
+@media (min-width:700px){.pimg svg{height:165px}}
+.pimg img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;top:8px;left:8px;z-index:2;font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--gold);color:var(--onrose)}
+.pb{padding:12px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.pn{font-family:var(--serif);font-weight:700;font-size:16px;line-height:1.2}
+.cn{font-size:12px;color:var(--mut)}
+.price{font-weight:700;color:var(--gold);font-size:17px}
+.sw{display:flex;gap:8px;flex-wrap:wrap}
+.sw button{width:24px;height:24px;border-radius:50%;border:2px solid var(--card);box-shadow:0 0 0 1px var(--line);cursor:pointer;padding:0}
+.sw button[aria-pressed=true]{box-shadow:0 0 0 2px var(--ink)}
+.row{display:flex;gap:8px;align-items:center}
+.sz{flex:0 0 78px;padding:10px 6px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:500 14px system-ui}
+.add{flex:1;padding:11px;border:0;border-radius:12px;background:var(--gold);color:var(--onrose);font:700 14px system-ui;cursor:pointer}
+.add:active{transform:scale(.98)}
+.none{padding:22px;color:var(--mut);text-align:center;border:1px dashed var(--line);border-radius:16px}
+.none a{color:var(--gold)}
+.req{max-width:1180px;margin:22px auto 0;padding:0 16px}
+.req .box{display:grid;gap:18px;background:linear-gradient(135deg,#17306b,#0f1b40);border:1px solid var(--line);border-radius:24px;padding:22px}
+@media (min-width:900px){.req .box{grid-template-columns:1fr 1.1fr;padding:34px;gap:40px}}
+.req h2{font-family:var(--serif);font-size:28px;margin:0 0 6px}
+.req p{margin:0;color:var(--soft);opacity:.9}
+.req ul{margin:12px 0 0;padding-left:18px;color:var(--soft);font-size:14px}
+.fld{display:block;margin-top:12px;font-size:13px;color:var(--mut)}
+.fld input{display:block;width:100%;margin-top:4px;padding:13px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:16px system-ui}
+.fld input:focus{outline:2px solid var(--gold);outline-offset:1px}
+.err{color:#ff8a80;font-size:13px;margin-top:10px;min-height:18px}
+.go{display:block;text-align:center;background:var(--wa);color:#06361a;font-weight:800;text-decoration:none;padding:15px 16px;border-radius:14px;font-size:16px;border:0;width:100%;cursor:pointer}
+.go.off{opacity:.55}
+.go2{display:block;text-align:center;background:var(--gold);color:var(--onrose);font-weight:800;text-decoration:none;padding:15px 16px;border-radius:14px;font-size:16px;border:0;width:100%;cursor:pointer}
+.ghost{display:block;margin-top:10px;text-align:center;background:none;border:1px solid var(--line);color:var(--ink);padding:12px;border-radius:12px;font-weight:600;width:100%;cursor:pointer}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:28px 16px 110px}
+footer b{font-family:var(--serif);color:var(--soft);letter-spacing:.1em}
+.fab{position:fixed;right:14px;bottom:16px;z-index:30;display:flex;align-items:center;gap:7px;background:var(--wa);color:#06361a;font-weight:700;text-decoration:none;padding:12px 16px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.35);transition:bottom .2s}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:35;background:var(--card);border-top:1px solid var(--line);padding:10px 16px;display:none;align-items:center;gap:12px}
+.bar.on{display:flex}
+.bar .tot{flex:1;font-size:13px;color:var(--mut)}
+.bar .tot b{display:block;color:var(--ink);font-size:18px}
+.bar button{background:var(--gold);color:var(--onrose);font-weight:700;border:0;padding:13px 18px;border-radius:12px;font-size:15px;cursor:pointer}
+.ov{position:fixed;inset:0;background:rgba(3,7,20,.7);z-index:60;opacity:0;visibility:hidden;transition:opacity .2s}
+.ov.on{opacity:1;visibility:visible}
+.sheet{position:fixed;left:0;right:0;bottom:0;max-height:92vh;overflow:auto;background:var(--card);border-radius:24px 24px 0 0;z-index:61;transform:translateY(100%);visibility:hidden;transition:transform .25s,visibility .25s;padding:18px 18px 26px}
+.sheet.on{transform:none;visibility:visible}
+@media (min-width:900px){.sheet{left:auto;top:0;max-height:none;width:460px;border-radius:0;transform:translateX(100%)}}
+.sh{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.sh h2{font-family:var(--serif);font-size:22px;margin:0}
+.x{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:20px;cursor:pointer}
+.stp{display:flex;gap:6px;margin-bottom:12px}
+.stp span{flex:1;text-align:center;font-size:12px;padding:7px 4px;border-radius:10px;background:var(--bg);color:var(--mut);border:1px solid var(--line)}
+.stp span.on{background:var(--gold);border-color:var(--gold);color:var(--onrose);font-weight:700}
+.ln{display:flex;align-items:center;gap:8px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.ln span{flex:1;min-width:0}
+.ln em{display:block;font-style:normal;color:var(--mut);font-size:12px}
+.ln button{width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:17px;cursor:pointer}
+.empty{color:var(--mut);padding:10px 0}
+.tt{display:flex;justify-content:space-between;margin:12px 0 14px;font-weight:700;font-size:18px}
+.lbl{margin-top:14px;font-size:13px;color:var(--mut)}
+.pays{display:flex;gap:6px;margin-top:6px;flex-wrap:wrap}
+.pays button{flex:1 1 auto;padding:11px 8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;font:600 13px system-ui;cursor:pointer}
+.pays button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--onrose)}
+.pinfo{margin:8px 0 12px;padding:10px 12px;border-radius:12px;background:var(--bg);border:1px dashed var(--line);font-size:13px;color:var(--mut)}
+.recap{font-size:13px;color:var(--mut);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:4px}
+.toast{position:fixed;left:50%;top:70px;transform:translate(-50%,-20px);background:var(--gold);color:var(--onrose);font-weight:700;padding:10px 16px;border-radius:999px;z-index:80;opacity:0;pointer-events:none;transition:.25s}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#top" id="top" aria-label="Jumelle, accueil"><svg class="lg" viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><circle cx="18" cy="24" r="14" fill="none" stroke="#f2b84b" stroke-width="2.6"/><circle cx="30" cy="24" r="14" fill="none" stroke="#cdd8ff" stroke-width="2.6"/><text x="24" y="31.5" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="21" fill="#fff">J</text></svg><span>JUMELLE<small>MODE FEMME ET HOMME</small></span></a>
+  <nav class="nav" aria-label="Menu"><a href="#boutique">Boutique</a><a href="#demande">Article introuvable ?</a><a href="#contact">Contact</a></nav>
+  <button class="cbtn" id="cbtn" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l1 13H5z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>Panier <span class="cnt" id="cnt">0</span></button>
+  <a class="nwa" id="navwa" href="#" target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg></a>
+</header>
+
+<section class="hero"><div class="in">
+  <div>
+    <p class="eyebrow">Nouvelle collection</p>
+    <h1>Habille-toi avec <em>style</em>, commande en 2 minutes</h1>
+    <p class="sub">Robes, pantalons, culottes, chemises et plus. Tous les styles, pour elle et pour lui.</p>
+  </div>
+  <div class="tiles">
+    <button class="tile f" id="tf"><span class="art" id="af"></span><b>Femme</b><span id="nf"></span></button>
+    <button class="tile h" id="th"><span class="art" id="ah"></span><b>Homme</b><span id="nh"></span></button>
+  </div>
+</div></section>
+
+<div class="how"><div><b>1</b>Choisis ta taille et ta couleur</div><div><b>2</b>Ouvre ton panier et remplis tes infos</div><div><b>3</b>Envoie ta commande sur WhatsApp</div></div>
+
+<div class="shop" id="boutique">
+  <aside class="side">
+    <h2>La boutique</h2>
+    <input id="q" type="search" placeholder="Chercher un habit" aria-label="Chercher un habit">
+    <div class="grp"><div class="t">Pour qui ?</div><div class="chips" id="c1"></div></div>
+    <div class="grp"><div class="t">Catégorie</div><div class="chips" id="c2"></div></div>
+  </aside>
+  <div class="main"><div class="items" id="grid"></div></div>
+</div>
+
+<section class="req" id="demande"><div class="box">
+  <div>
+    <h2>Tu ne trouves pas ton article ?</h2>
+    <p>Dis-nous ce que tu cherches. Jumelle te répond sur WhatsApp.</p>
+    <ul><li>Écris le nom de l'article</li><li>Donne ton nom, ton numéro et ta ville</li><li>Appuie sur le bouton : WhatsApp s'ouvre</li></ul>
+  </div>
+  <form id="rf" novalidate>
+    <label class="fld">Nom de l'article cherché<input id="r-art" placeholder="Ex : robe rouge longue, taille L"></label>
+    <label class="fld">Ton nom<input id="r-nm" autocomplete="name" placeholder="Ex : Serge"></label>
+    <label class="fld">Ton numéro<input id="r-tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="Ex : 07 00 00 00 00"></label>
+    <label class="fld">Ta ville<input id="r-vl" autocomplete="address-level2" placeholder="Ex : Abidjan"></label>
+    <div class="err" id="r-er" role="alert"></div>
+    <a class="go" id="r-go" href="#" target="_blank" rel="noopener">Envoyer ma demande sur WhatsApp</a>
+  </form>
+</div></section>
+
+<footer id="contact"><svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true" style="display:block;margin:0 auto 6px"><circle cx="18" cy="24" r="14" fill="none" stroke="#f2b84b" stroke-width="2.6"/><circle cx="30" cy="24" r="14" fill="none" stroke="#cdd8ff" stroke-width="2.6"/><text x="24" y="31.5" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="21" fill="#fff">J</text></svg><b>JUMELLE</b><br>Commande et conseils sur WhatsApp : 07 78 69 07 89</footer>
+
+<a class="fab" id="fab" href="#" target="_blank" rel="noopener" aria-label="Discuter avec Jumelle sur WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>WhatsApp</a>
+<div class="bar" id="bar"><div class="tot"><span id="cn2">0 article</span><b id="ct">0 F</b></div><button id="bopen">Voir mon panier</button></div>
+<div class="toast" id="toast" role="status"></div>
+
+<div class="ov" id="ov"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sht" inert>
+  <div class="sh"><h2 id="sht">Mon panier</h2><button class="x" id="cx" aria-label="Fermer">×</button></div>
+  <div class="stp"><span id="st1" class="on">1. Panier</span><span id="st2">2. Mes infos</span></div>
+  <div id="s1">
+    <div id="ln"></div>
+    <div class="tt"><span>Total</span><span id="tt">0 F</span></div>
+    <div class="err" id="e1" role="alert"></div>
+    <button class="go2" id="next">Continuer</button>
+  </div>
+  <div id="s2" hidden>
+    <div class="recap" id="recap"></div>
+    <label class="fld">Ton nom<input id="nm" autocomplete="name" placeholder="Ex : Serge"></label>
+    <label class="fld">Ton numéro (WhatsApp ou appel)<input id="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="Ex : 07 00 00 00 00"></label>
+    <label class="fld">Ville et quartier de livraison<input id="ad" placeholder="Ex : Abidjan, Yopougon Selmer"></label>
+    <div class="lbl">Livraison</div>
+    <div class="pays" id="dls"></div>
+    <div class="pinfo" id="dinfo">Choisis livraison à Abidjan ou expédition hors Abidjan.</div>
+    <div class="lbl">Comment veux-tu payer ?</div>
+    <div class="pays" id="pays"></div>
+    <div class="pinfo" id="pinfo"></div>
+    <div class="err" id="er" role="alert"></div>
+    <a class="go" id="send" href="#" target="_blank" rel="noopener">Envoyer ma commande sur WhatsApp</a>
+    <button class="ghost" id="back">← Retour au panier</button>
+  </div>
+</div>
+
+<script>
+
+var NUM="2250778690789";
+var WAVE="";var OM="";
+var $=function(i){return document.getElementById(i)};
+var fm=function(n){return n.toLocaleString("fr-FR").replace(/[  ]/g," ")+" F"};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function sh(h,a){var n=parseInt(h.slice(1),16),r=Math.max(0,Math.min(255,(n>>16)+a)),g=Math.max(0,Math.min(255,((n>>8)&255)+a)),b=Math.max(0,Math.min(255,(n&255)+a));return "#"+((1<<24)+(r<<16)+(g<<8)+b).toString(16).slice(1)}
+
+/* Dessins des habits : k = type. c = couleur. Ce sont des illustrations, à remplacer par de vraies photos plus tard. */
+var G={
+ robe:function(c,d){return '<path d="M38 8h5l7 12 7-12h5l2 40 19 62q-31 9-62 0l19-62z" fill="'+c+'"/><path d="M36 48h28v6H36z" fill="'+d+'"/><path d="M36 54l-17 56M64 54l17 56" stroke="'+d+'" stroke-width="1.2" opacity=".5"/>'},
+ robel:function(c,d){return '<path d="M38 8h5l7 12 7-12h5l2 40 14 70q-33 6-62 0l14-70z" fill="'+c+'"/><path d="M36 48h28v6H36z" fill="'+d+'"/><path d="M52 70l9 48" stroke="'+d+'" stroke-width="1.4" opacity=".6"/>'},
+ robec:function(c,d){return '<path d="M38 12h5l7 10 7-10h5l2 36 12 44q-28 7-58 0l12-44z" fill="'+c+'"/><path d="M36 48h28v5H36z" fill="'+d+'"/>'},
+ jupe:function(c,d){return '<path d="M34 22h32l22 88q-38 8-76 0z" fill="'+c+'"/><rect x="34" y="18" width="32" height="7" rx="2" fill="'+d+'"/><path d="M44 28l-8 80M52 28v82M60 28l8 80" stroke="'+d+'" stroke-width="1.2" opacity=".5"/>'},
+ pant:function(c,d){return '<path d="M33 12h34l5 100H55l-5-62-5 62H28z" fill="'+c+'"/><rect x="33" y="10" width="34" height="8" rx="2" fill="'+d+'"/><path d="M50 18v32" stroke="'+d+'" stroke-width="1.5"/>'},
+ palazzo:function(c,d){return '<path d="M33 12h34l16 100H54l-4-58-4 58H17z" fill="'+c+'"/><rect x="33" y="10" width="34" height="8" rx="2" fill="'+d+'"/><path d="M50 18v36" stroke="'+d+'" stroke-width="1.5"/>'},
+ jean:function(c,d){return '<path d="M33 12h34l5 100H55l-5-62-5 62H28z" fill="'+c+'"/><rect x="33" y="10" width="34" height="8" rx="2" fill="'+d+'"/><path d="M50 18v32M36 22q6 8 10 4M64 22q-6 8-10 4" stroke="#fff" stroke-width="1.3" fill="none" stroke-dasharray="2 2" opacity=".7"/><circle cx="50" cy="20" r="1.8" fill="#e6c36a"/>'},
+ cargo:function(c,d){return '<path d="M33 12h34l5 100H55l-5-62-5 62H28z" fill="'+c+'"/><rect x="33" y="10" width="34" height="8" rx="2" fill="'+d+'"/><rect x="32" y="58" width="12" height="14" rx="2" fill="'+d+'" opacity=".7"/><rect x="56" y="58" width="12" height="14" rx="2" fill="'+d+'" opacity=".7"/><path d="M50 18v30" stroke="'+d+'" stroke-width="1.5"/>'},
+ short:function(c,d){return '<path d="M32 24h36l7 46H55l-5-24-5 24H25z" fill="'+c+'"/><rect x="32" y="22" width="36" height="8" rx="2" fill="'+d+'"/><path d="M50 30v16" stroke="'+d+'" stroke-width="1.5"/>'},
+ crop:function(c,d){return '<path d="M30 28l14-8q6 8 12 0l14 8 8 18-12 5v10H34V51l-12-5z" fill="'+c+'"/><path d="M44 20q6 9 12 0" stroke="'+d+'" stroke-width="2" fill="none"/>'},
+ tee:function(c,d){return '<path d="M30 20l14-7q6 9 12 0l14 7 10 24-13 6v52H33V50l-13-6z" fill="'+c+'"/><path d="M44 13q6 9 12 0" stroke="'+d+'" stroke-width="2.2" fill="none"/>'},
+ chemise:function(c,d){return '<path d="M34 18l16 8 16-8 14 6-4 74-12-8-4 18H40l-4-18-12 8-4-74z" fill="'+c+'"/><path d="M34 18l16 14 16-14-6-6-10 8-10-8z" fill="'+d+'"/><path d="M50 32v76" stroke="'+d+'" stroke-width="1.4"/><circle cx="50" cy="46" r="1.6" fill="'+d+'"/><circle cx="50" cy="62" r="1.6" fill="'+d+'"/><circle cx="50" cy="78" r="1.6" fill="'+d+'"/><circle cx="50" cy="94" r="1.6" fill="'+d+'"/>'},
+ veste:function(c,d){return '<path d="M34 14l16 10 16-10 16 8 6 74-14 3-4-34v50H34V75l-4 34-14-3 6-74z" fill="'+c+'"/><path d="M34 14l16 10v86M66 14L50 24" stroke="'+d+'" stroke-width="1.6" fill="none"/><rect x="36" y="74" width="10" height="3" rx="1.5" fill="'+d+'"/><rect x="54" y="74" width="10" height="3" rx="1.5" fill="'+d+'"/>'},
+ blazer:function(c,d){return '<path d="M32 12l18 14 18-14 14 10 6 78-12 2-4-32v46H32V70l-4 32-12-2 6-78z" fill="'+c+'"/><path d="M50 26l-12 28 12 8 12-8z" fill="'+d+'"/><path d="M32 12l18 14M68 12L50 26" stroke="'+d+'" stroke-width="1.6"/><circle cx="50" cy="76" r="1.8" fill="'+d+'"/><circle cx="50" cy="92" r="1.8" fill="'+d+'"/>'}
+};
+function art(k,c){return '<svg viewBox="0 0 100 120" role="img" aria-label="Illustration '+esc(k)+'">'+G[k](c,sh(c,-45))+'</svg>'}
+
+var IMG={};/* Photos reelles : IMG.cle="data:image/jpeg;base64,..." puis img:"cle" dans la liste des habits */
+var C={rose:["Rose","#e58aa8"],rouge:["Rouge","#c0392b"],jaune:["Jaune","#e8b930"],noir:["Noir","#23201f"],bordeaux:["Bordeaux","#7d1f45"],vert:["Émeraude","#1f8a5f"],bleu:["Bleu","#2f5d9e"],jean:["Bleu jean","#3f6ca8"],blanc:["Blanc","#f2ece4"],beige:["Beige","#cfae86"],kaki:["Kaki","#6f7a45"],gris:["Gris","#8a8f98"],violet:["Violet","#7a4aa8"],marine:["Marine","#1d2f5a"],orange:["Orange","#e07b2e"]};
+var SA=["S","M","L","XL","XXL"],SP=["36","38","40","42","44","46"];
+/* LISTE DES HABITS. g = F (femme) ou H (homme). t = catégorie. k = dessin. cl = couleurs. p = prix en F (prix provisoires, à remplacer). */
+var P=[
+ {n:"Robe fleurie",g:"F",t:"Robes",k:"robe",p:8000,cl:["rose","rouge","jaune","violet"],z:SA,tag:"Populaire"},
+ {n:"Robe de soirée longue",g:"F",t:"Robes",k:"robel",p:15000,cl:["noir","bordeaux","vert","bleu"],z:SA},
+ {n:"Robe courte",g:"F",t:"Robes",k:"robec",p:7000,cl:["rouge","noir","orange","rose"],z:SA,tag:"Nouveau"},
+ {n:"Jupe plissée",g:"F",t:"Culottes et jupes",k:"jupe",p:6000,cl:["beige","noir","bordeaux","vert"],z:SA},
+ {n:"Culotte / short femme",g:"F",t:"Culottes et jupes",k:"short",p:5000,cl:["jean","noir","blanc","rose"],z:SA},
+ {n:"Jean femme taille haute",g:"F",t:"Pantalons",k:"jean",p:9000,cl:["jean","noir","gris"],z:SP,tag:"Populaire"},
+ {n:"Pantalon palazzo",g:"F",t:"Pantalons",k:"palazzo",p:8500,cl:["noir","beige","bordeaux","marine"],z:SP},
+ {n:"Pantalon cigarette",g:"F",t:"Pantalons",k:"pant",p:8000,cl:["noir","beige","rouge","gris"],z:SP},
+ {n:"Crop top",g:"F",t:"Hauts",k:"crop",p:4000,cl:["blanc","noir","rose","jaune"],z:SA},
+ {n:"Top élégant",g:"F",t:"Hauts",k:"tee",p:5000,cl:["bordeaux","vert","blanc","violet"],z:SA},
+ {n:"Chemise femme",g:"F",t:"Hauts",k:"chemise",p:7000,cl:["blanc","bleu","rose","beige"],z:SA},
+ {n:"Veste blazer",g:"F",t:"Vestes",k:"blazer",p:12000,cl:["noir","beige","bordeaux","marine"],z:SA,tag:"Nouveau"},
+ {n:"T-shirt homme",g:"H",t:"Hauts",k:"tee",p:4500,cl:["blanc","noir","bleu","kaki"],z:SA,tag:"Populaire"},
+ {n:"Chemise manches longues",g:"H",t:"Hauts",k:"chemise",p:7000,cl:["blanc","bleu","noir","beige"],z:SA},
+ {n:"Pantalon tissu homme",g:"H",t:"Pantalons",k:"pant",p:9500,cl:["noir","gris","marine","beige"],z:SP},
+ {n:"Jean homme",g:"H",t:"Pantalons",k:"jean",p:10000,cl:["jean","noir","gris"],z:SP,tag:"Populaire"},
+ {n:"Pantalon cargo",g:"H",t:"Pantalons",k:"cargo",p:10000,cl:["kaki","noir","beige"],z:SP,tag:"Nouveau"},
+ {n:"Culotte / short homme",g:"H",t:"Culottes et jupes",k:"short",p:5000,cl:["jean","noir","kaki","gris"],z:SA},
+ {n:"Veste / blouson",g:"H",t:"Vestes",k:"veste",p:14000,cl:["noir","kaki","jean","marine"],z:SA}
+];
+P.forEach(function(p){p.bg=sh(C[p.cl[0]][1],0)});
+
+
+var G1="T",G2="T",ref="",cart=[],pay="",step=1,opener=null;
+function mk(){var d=new Date(),m=("0"+(d.getMonth()+1)).slice(-2)+("0"+d.getDate()).slice(-2);return "JM-"+m+"-"+Math.floor(1000+Math.random()*9000)}
+ref=mk();
+function norm(s){return s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"")}
+var HI="https://wa.me/"+NUM+"?text="+encodeURIComponent("Bonjour Jumelle, j'ai une question sur vos habits.");
+$("navwa").href=HI;$("fab").href=HI;
+function toast(t){var e=$("toast");e.textContent=t;e.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(function(){e.classList.remove("on")},1200)}
+
+/* Tuiles Femme / Homme */
+$("af").innerHTML=art("robe","#e58aa8");$("ah").innerHTML=art("chemise","#9fb7e8");
+$("nf").textContent=P.filter(function(p){return p.g==="F"}).length+" modèles";
+$("nh").textContent=P.filter(function(p){return p.g==="H"}).length+" modèles";
+function pick(g){G1=g;G2="T";renderChips();draw();$("boutique").scrollIntoView({behavior:"smooth"})}
+$("tf").onclick=function(){pick("F")};$("th").onclick=function(){pick("H")};
+
+function mkChips(el,list,cur,set){el.innerHTML="";list.forEach(function(x){var b=document.createElement("button");b.textContent=x[1];b.setAttribute("aria-pressed",x[0]===cur);b.onclick=function(){set(x[0]);renderChips();draw()};el.appendChild(b)})}
+function renderChips(){
+  mkChips($("c1"),[["T","Tous"],["F","Femme"],["H","Homme"]],G1,function(v){G1=v});
+  mkChips($("c2"),[["T","Tout"],["Robes","Robes"],["Pantalons","Pantalons"],["Culottes et jupes","Culottes et jupes"],["Hauts","Hauts"],["Vestes","Vestes"]],G2,function(v){G2=v});
+}
+renderChips();
+
+function draw(){
+  var g=$("grid"),q=norm($("q").value.trim()),k=0;g.innerHTML="";
+  P.forEach(function(p,i){
+    if(G1!=="T"&&p.g!==G1)return;
+    if(G2!=="T"&&p.t!==G2)return;
+    if(q&&norm(p.n+" "+p.t+" "+(p.g==="F"?"femme":"homme")).indexOf(q)<0)return;
+    k++;
+    var ci=0,d=document.createElement("article");d.className="it";
+    d.innerHTML='<div class="pimg">'+(p.tag?'<span class="badge">'+p.tag+'</span>':'')+'<span class="art"></span></div><div class="pb"><div class="pn">'+esc(p.n)+'</div><div class="cn">'+(p.g==="F"?"Femme":"Homme")+' · '+esc(p.t)+'</div><div class="price">'+fm(p.p)+'</div><div class="sw" role="group" aria-label="Couleur"></div><div class="cn colname"></div><div class="row"><select class="sz" aria-label="Taille">'+p.z.map(function(s){return "<option>"+s+"</option>"}).join("")+'</select><button class="add">Ajouter</button></div></div>';
+    var pi=d.querySelector(".pimg"),ar=d.querySelector(".art"),sw=d.querySelector(".sw"),cnm=d.querySelector(".colname");
+    function paint(){var c=C[p.cl[ci]];ar.innerHTML=p.img&&IMG[p.img]?'<img alt="'+esc(p.n)+'" src="'+IMG[p.img]+'">':art(p.k,c[1]);var n=parseInt(c[1].slice(1),16),lum=((n>>16)*0.3+((n>>8)&255)*0.59+(n&255)*0.11);pi.style.background=lum>150?"linear-gradient(160deg,#2a3f82,#1a2a5c)":"linear-gradient(160deg,#eef2ff,#c4d0f1)";cnm.textContent=c[0];sw.querySelectorAll("button").forEach(function(b,j){b.setAttribute("aria-pressed",j===ci)})}
+    p.cl.forEach(function(key,j){var b=document.createElement("button");b.style.background=C[key][1];b.setAttribute("aria-label",C[key][0]);b.setAttribute("aria-pressed","false");b.onclick=function(){ci=j;paint()};sw.appendChild(b)});
+    paint();
+    d.querySelector(".add").onclick=function(){
+      var s=d.querySelector(".sz").value,c=C[p.cl[ci]][0],f=null;
+      cart.forEach(function(l){if(l.i===i&&l.s===s&&l.c===c)f=l});
+      if(f)f.q++;else cart.push({i:i,s:s,c:c,q:1});
+      toast("Ajouté au panier ✓");upd();
+    };
+    g.appendChild(d);
+  });
+  if(!k)g.innerHTML='<div class="none">Aucun habit trouvé. <a href="#demande">Fais une demande ici</a>, Jumelle te répond sur WhatsApp.</div>';
+}
+$("q").oninput=draw;
+
+/* Panier en tiroir */
+function show(n){step=n;$("s1").hidden=n!==1;$("s2").hidden=n!==2;$("st1").classList.toggle("on",n===1);$("st2").classList.toggle("on",n===2);$("sht").textContent=n===1?"Mon panier":"Mes informations";$("sheet").scrollTop=0}
+function openCart(){opener=document.activeElement;show(1);$("ov").classList.add("on");var s=$("sheet");s.classList.add("on");s.inert=false;document.body.classList.add("lock");setTimeout(function(){$("cx").focus()},50)}
+function closeCart(){$("ov").classList.remove("on");var s=$("sheet");s.classList.remove("on");s.inert=true;document.body.classList.remove("lock");if(opener&&opener.focus)opener.focus()}
+$("cbtn").onclick=openCart;$("bopen").onclick=openCart;$("cx").onclick=closeCart;$("ov").onclick=closeCart;
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&$("sheet").classList.contains("on"))closeCart()});
+$("next").onclick=function(){if(!cart.length){$("e1").textContent="Ajoute au moins un habit au panier.";return}$("e1").textContent="";show(2)};
+$("back").onclick=function(){show(1)};
+
+var DLV=[["Livraison à Abidjan","1 000 à 2 000 F"],["Expédition hors Abidjan","1 500 à 2 500 F"]],dl=-1;
+var dd=$("dls");
+DLV.forEach(function(x,k){
+  var b=document.createElement("button");b.textContent=x[0];b.setAttribute("aria-pressed","false");
+  b.onclick=function(){dl=k;dd.querySelectorAll("button").forEach(function(y){y.setAttribute("aria-pressed",y===b)});$("dinfo").textContent="Frais de livraison : "+x[1]+" en plus du total. Jumelle confirme le montant exact sur WhatsApp.";$("er").textContent="";upd()};
+  dd.appendChild(b);
+});
+var PM=["Wave","Orange Money","À la livraison"];
+function pinfo(){
+  var t="";
+  if(pay==="Wave")t=WAVE?"Envoie le montant au numéro Wave "+WAVE+", puis envoie la capture du paiement sur WhatsApp.":"Jumelle t'enverra son numéro Wave sur WhatsApp. Tu paies, puis tu envoies la capture.";
+  else if(pay==="Orange Money")t=OM?"Envoie le montant au numéro Orange Money "+OM+", puis envoie la capture du paiement sur WhatsApp.":"Jumelle t'enverra son numéro Orange Money sur WhatsApp. Tu paies, puis tu envoies la capture.";
+  else if(pay==="À la livraison")t="Tu paies en main propre quand tu reçois ton habit.";
+  else t="Choisis un mode de paiement.";
+  $("pinfo").textContent=t;
+}
+var pp=$("pays");
+PM.forEach(function(m){var b=document.createElement("button");b.textContent=m;b.setAttribute("aria-pressed","false");b.onclick=function(){pay=m;pp.querySelectorAll("button").forEach(function(y){y.setAttribute("aria-pressed",y===b)});$("er").textContent="";pinfo();upd()};pp.appendChild(b)});
+pinfo();
+
+function cl(i){var d=$(i).value.replace(/\D/g,"");if(d.indexOf("225")===0&&d.length===13)d=d.slice(3);return d}
+function okTel(d){return d.length===10&&/^(01|05|07|25|27)/.test(d)}
+function fmtTel(d){return d.replace(/(\d{2})(?=\d)/g,"$1 ")}
+
+function upd(){
+  var t=0,n=0,m=[],h="";
+  cart.forEach(function(l,j){
+    var p=P[l.i],s=p.p*l.q;t+=s;n+=l.q;
+    m.push(l.q+" x "+p.n+" ("+(p.g==="F"?"femme":"homme")+"), taille "+l.s+", "+l.c+" = "+fm(s));
+    h+='<div class="ln"><span>'+esc(p.n)+'<em>Taille '+esc(l.s)+' · '+esc(l.c)+' · '+fm(p.p)+'</em></span><button data-j="'+j+'" data-d="-1" aria-label="Moins">−</button><b>'+l.q+'</b><button data-j="'+j+'" data-d="1" aria-label="Plus">+</button></div>';
+  });
+  var ln=$("ln");
+  ln.innerHTML=h||'<div class="empty">Ton panier est vide. Ferme cette fenêtre et ajoute un habit.</div>';
+  ln.querySelectorAll("button").forEach(function(b){b.onclick=function(){var l=cart[+b.dataset.j];l.q+=+b.dataset.d;if(l.q<=0)cart.splice(+b.dataset.j,1);upd()}});
+  $("tt").textContent=fm(t);$("ct").textContent=fm(t);
+  $("cn2").textContent=n+(n>1?" articles":" article");$("cnt").textContent=n;
+  $("recap").textContent=n+(n>1?" articles":" article")+" · Total habits "+fm(t)+" (+ livraison)";
+  var msg="Bonjour Jumelle, je voudrais commander (commande N° "+ref+") :\n"+m.join("\n")+"\nTotal habits : "+fm(t)+"\nLivraison : "+(dl<0?"":DLV[dl][0]+", "+DLV[dl][1]+" (à confirmer)")+"\nNom : "+$("nm").value.trim()+"\nNuméro : "+fmtTel(cl("tel"))+"\nVille / quartier : "+$("ad").value.trim()+"\nPaiement : "+pay;
+  $("send").href="https://wa.me/"+NUM+"?text="+encodeURIComponent(msg);
+  $("send").classList.toggle("off",n===0);
+  $("bar").classList.toggle("on",n>0&&!$("sheet").classList.contains("on"));
+  $("fab").style.bottom=n>0?"84px":"16px";
+}
+["nm","tel","ad"].forEach(function(i){$(i).oninput=function(){$("er").textContent="";upd()}});
+$("send").onclick=function(e){
+  var er="";
+  if(!cart.length)er="Ajoute au moins un habit au panier.";
+  else if(!$("nm").value.trim())er="Écris ton nom.";
+  else if(!okTel(cl("tel")))er="Écris ton numéro à 10 chiffres, par exemple 07 00 00 00 00.";
+  else if(!$("ad").value.trim())er="Écris ta ville et ton quartier.";
+  else if(dl<0)er="Choisis livraison à Abidjan ou expédition hors Abidjan.";
+  else if(!pay)er="Choisis comment tu veux payer.";
+  if(er){e.preventDefault();$("er").textContent=er;return}
+  setTimeout(function(){ref=mk();cart=[];upd();closeCart()},800);
+};
+var _o=openCart,_c=closeCart;
+openCart=function(){_o();$("bar").classList.remove("on")};
+closeCart=function(){_c();upd()};
+$("cbtn").onclick=function(){openCart()};$("bopen").onclick=function(){openCart()};$("cx").onclick=function(){closeCart()};$("ov").onclick=function(){closeCart()};
+
+/* Formulaire : article introuvable */
+function rmsg(){return "Bonjour Jumelle, je ne trouve pas mon article sur le site, je voudrais le demander :\nArticle : "+$("r-art").value.trim()+"\nNom : "+$("r-nm").value.trim()+"\nNuméro : "+fmtTel(cl("r-tel"))+"\nVille : "+$("r-vl").value.trim()}
+function rupd(){$("r-go").href="https://wa.me/"+NUM+"?text="+encodeURIComponent(rmsg())}
+["r-art","r-nm","r-tel","r-vl"].forEach(function(i){$(i).oninput=function(){$("r-er").textContent="";rupd()}});
+$("rf").onsubmit=function(e){e.preventDefault()};
+$("r-go").onclick=function(e){
+  var er="";
+  if(!$("r-art").value.trim())er="Écris le nom de l'article que tu cherches.";
+  else if(!$("r-nm").value.trim())er="Écris ton nom.";
+  else if(!okTel(cl("r-tel")))er="Écris ton numéro à 10 chiffres, par exemple 07 00 00 00 00.";
+  else if(!$("r-vl").value.trim())er="Écris ta ville.";
+  if(er){e.preventDefault();$("r-er").textContent=er;return}
+  rupd();
+};
+rupd();draw();upd();
+</script>
+</body>
+</html>
